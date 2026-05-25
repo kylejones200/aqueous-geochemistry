@@ -1,0 +1,23 @@
+course: EESC 5200 Aqueous Geochemistry
+run:
+  log_level: INFO
+  title: Aqueous Geochemistry
+paths:
+  data_dir: data
+  outputs:
+    geochem_scatter: data/geochem_scatter.png
+    correlation_matrix: data/correlation_matrix.csv
+    univariate_regression: data/univariate_regression_duckdb.csv
+    multivariate_regression: data/multivariate_regression.csv
+    variogram_empirical: data/variogram_empirical.csv
+    variogram_model: data/variogram_model.csv
+    variogram_plot: data/variogram.png
+npwgd:
+  region: mid_atlantic
+  water_chemistry_table_key: water_chemistry_table
+  water_chemistry_table: water_chemistry_mid_atlantic
+parameters:
+  preview_rows: 12
+  acid_ph_threshold: 5.5
+  pb_ug_l_threshold: 10.0
+  variogram_n_lags: 12
